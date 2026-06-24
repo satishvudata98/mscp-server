@@ -1,0 +1,6 @@
+langchain-openai
+langchain-community
+langchain-core
+chromadb==1.5.9
+fastmcp
+python-dotenv
